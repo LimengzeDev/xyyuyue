@@ -1,0 +1,82 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{169BC559-B43C-4373-AFE9-C190636A91A4}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>YuYue.Model</RootNamespace>
+    <AssemblyName>YuYue.Model</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <AppDesigner Include="Properties\" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="auth_dept.cs" />
+    <Compile Include="auth_module.cs" />
+    <Compile Include="auth_module_dtree.cs" />
+    <Compile Include="auth_module_menu.cs" />
+    <Compile Include="auth_module_tree.cs" />
+    <Compile Include="auth_module_tree_CheckArr.cs" />
+    <Compile Include="auth_Role.cs" />
+    <Compile Include="auth_userInfo.cs" />
+    <Compile Include="face_delete_log.cs" />
+    <Compile Include="face_lib.cs" />
+    <Compile Include="face_logs.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="sys_area.cs" />
+    <Compile Include="sys_area_tree.cs" />
+    <Compile Include="sys_config.cs" />
+    <Compile Include="sys_log.cs" />
+    <Compile Include="xy_app_version.cs" />
+    <Compile Include="xy_classbrands.cs" />
+    <Compile Include="xy_door_open_record.cs" />
+    <Compile Include="xy_kq_temp.cs" />
+    <Compile Include="xy_kq_temp_record.cs" />
+    <Compile Include="xy_kq_temp_user.cs" />
+    <Compile Include="xy_msg.cs" />
+    <Compile Include="xy_msg_cate.cs" />
+    <Compile Include="xy_msg_receive.cs" />
+    <Compile Include="xy_news.cs" />
+    <Compile Include="xy_place.cs" />
+    <Compile Include="xy_reboot_once.cs" />
+    <Compile Include="xy_reboot_rule.cs" />
+    <Compile Include="xy_reboot_time.cs" />
+    <Compile Include="xy_scan.cs" />
+    <Compile Include="xy_Weather.cs" />
+    <Compile Include="xy_WebSorket.cs" />
+    <Compile Include="xy_welcome_message.cs" />
+    <Compile Include="xy_zd_type.cs" />
+    <Compile Include="xy_zd_value.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Newtonsoft.Json\Newtonsoft.Json.csproj">
+      <Project>{169BC559-B43C-4373-AFE9-C190636A919E}</Project>
+      <Name>Newtonsoft.Json</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

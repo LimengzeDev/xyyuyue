@@ -1,0 +1,98 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 11.00
+# Visual Studio 2010
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "COM.Excel", "COM.Excel\COM.Excel.csproj", "{169BC559-B43C-4373-AFE9-C190636A9198}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Excel", "Excel\Excel.csproj", "{169BC559-B43C-4373-AFE9-C190636A9199}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "HtmlAgilityPack", "HtmlAgilityPack\HtmlAgilityPack.csproj", "{169BC559-B43C-4373-AFE9-C190636A919A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ICSharpCode.SharpZipLib", "ICSharpCode.SharpZipLib\ICSharpCode.SharpZipLib.csproj", "{169BC559-B43C-4373-AFE9-C190636A919B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "log4net", "log4net\log4net.csproj", "{169BC559-B43C-4373-AFE9-C190636A919C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Microsoft.CodeDom.Providers.DotNetCompilerPlatform", "Microsoft.CodeDom.Providers.DotNetCompilerPlatform\Microsoft.CodeDom.Providers.DotNetCompilerPlatform.csproj", "{169BC559-B43C-4373-AFE9-C190636A919D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Newtonsoft.Json", "Newtonsoft.Json\Newtonsoft.Json.csproj", "{169BC559-B43C-4373-AFE9-C190636A919E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "NPOI", "NPOI\NPOI.csproj", "{169BC559-B43C-4373-AFE9-C190636A919F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YuYue.Authority", "YuYue.Authority\YuYue.Authority.csproj", "{169BC559-B43C-4373-AFE9-C190636A91A0}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YuYue.BLL", "YuYue.BLL\YuYue.BLL.csproj", "{169BC559-B43C-4373-AFE9-C190636A91A1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YuYue.Common", "YuYue.Common\YuYue.Common.csproj", "{169BC559-B43C-4373-AFE9-C190636A91A2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YuYue.DBUtility", "YuYue.DBUtility\YuYue.DBUtility.csproj", "{169BC559-B43C-4373-AFE9-C190636A91A3}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YuYue.Model", "YuYue.Model\YuYue.Model.csproj", "{169BC559-B43C-4373-AFE9-C190636A91A4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "YuYue.Web", "YuYue.Web\YuYue.Web.csproj", "{169BC559-B43C-4373-AFE9-C190636A91A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{169BC559-B43C-4373-AFE9-C190636A9198}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A9198}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A9198}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A9198}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A9199}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A9199}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A9199}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A9199}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A919F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A0}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A3}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A3}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A3}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{169BC559-B43C-4373-AFE9-C190636A91A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
